@@ -1,0 +1,85 @@
+.mainc{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(1);
+}
+.ddd{
+    display: inline-block;
+    grid-column: 1/4;
+}
+.main{
+    grid-column: 4/13;
+}
+.ddd>ol>a>li{
+    margin: 1em;
+    font-size: 80%;
+
+}
+.ddd>ol>a>li{
+
+        padding: 1em;
+        margin-left: 0.2em;
+         display: flex;
+
+
+    
+    border-style:initial;
+    border-radius: 8%;
+    background-image: url(https://img.freepik.com/free-vector/business-background-vector-blue-abstract-style_53876-126697.jpg?semt=ais_hybrid&w=740&q=80);
+
+
+}
+.ddd{
+    font-size: 180% ;
+  
+
+}
+
+
+
+
+
+body{
+    background-image: url(data:image/jpeg;base64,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);
+    background-size:100% ;
+}
+@media (max-width: 673px){
+    .ddd{
+        font-size: 100%;
+    }
+}
+@media (max-width: 356px){
+    .ddd{
+        font-size: 70%;
+    }
+}
+
+
+
+
+
+
+
+@media (max-width: 1000px){
+    .disc p{
+        font-size: 300%;
+    }
+    .disc h2{
+        font-size: 450%;
+    }
+    span{
+        font-size: 350%;
+    }
+}
+@media (max-width: 600px){
+        .disc p{
+        font-size: 200%;
+    }
+    .disc h2{
+        font-size: 300%;
+    }
+    span{
+        font-size: 250%;
+
+    }
+}

@@ -1,0 +1,57 @@
+.exit{
+    display: inline-block;
+    border: solid;
+    border-radius: 18%;
+    padding: 1em;
+    background-color: brown;
+    font-size: 130%;
+    color: black;
+  
+}
+.main{
+    margin-left:1em ;
+    text-align: left;
+}
+.exit>a{
+      text-decoration: none;
+      color: black;
+}
+h1{
+    font-size: 500%;
+    color: aqua;
+}
+.opis{
+    font-size: 300%;
+}
+body{
+    background-image: url(https://img.freepik.com/premium-vector/black-striped-background-diagonal-stripes_322958-2715.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size:100% ;
+}
+.main{
+    color: aliceblue;
+}
+@media (max-width: 1200px){
+    .opis{
+        font-size: 230%;
+
+}
+}
+@media (max-width: 777px){
+    .opis{
+        font-size: 180%;
+    }
+    .exit{
+        font-size: 100%;
+    }
+}
+@media (max-width: 550px){
+    .opis{
+        font-size: 120%;
+    }
+        .exit{
+        font-size: 85%;
+    }
+    h1{
+        font-size: 300%;
+    }
+}
